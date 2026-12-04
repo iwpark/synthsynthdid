@@ -1,0 +1,11 @@
+batch 1 {'SC': '43.69 ms', 'SDID': '85.66 ms', 'ASCM': '45.84 ms', 'SyncTwin': '110.45 ms', 'Milestone (GRU-dist)': '0.57 ms', 'Attn-SDID': '0.67 ms'}
+batch 10 {'SC': '7.12 ms', 'SDID': '12.86 ms', 'ASCM': '7.30 ms', 'SyncTwin': '77.22 ms', 'Milestone (GRU-dist)': '0.25 ms', 'Attn-SDID': '0.33 ms'}
+batch 100 {'SC': '3.35 ms', 'SDID': '4.96 ms', 'ASCM': '3.52 ms', 'SyncTwin': '84.73 ms', 'Milestone (GRU-dist)': '0.29 ms', 'Attn-SDID': '0.35 ms'}
+batch 1000 {'SC': '3.17 ms', 'SDID': '4.39 ms', 'ASCM': '3.37 ms', 'SyncTwin': '100.88 ms', 'Milestone (GRU-dist)': '0.33 ms', 'Attn-SDID': '0.38 ms'}
+donors 10 {'SC': '1.33 ms', 'SDID': '3.30 ms', 'ASCM': '1.39 ms', 'SyncTwin': '21.93 ms', 'Attn-SDID': '0.08 ms'}
+donors 20 {'SC': '2.45 ms', 'SDID': '4.36 ms', 'ASCM': '2.17 ms', 'SyncTwin': '43.21 ms', 'Attn-SDID': '0.16 ms'}
+donors 38 {'SC': '3.55 ms', 'SDID': '5.72 ms', 'ASCM': '5.08 ms', 'SyncTwin': '82.51 ms', 'Attn-SDID': '0.33 ms'}
+donors 75 {'SC': '9.86 ms', 'SDID': '13.82 ms', 'ASCM': '11.16 ms', 'SyncTwin': '163.39 ms', 'Attn-SDID': '0.70 ms'}
+donors 150 {'SC': '30.40 ms', 'SDID': '31.53 ms', 'ASCM': '32.37 ms', 'SyncTwin': '354.63 ms', 'Attn-SDID': '1.75 ms'}
+donors 300 {'SC': '101.80 ms', 'SDID': '110.78 ms', 'ASCM': '106.40 ms', 'SyncTwin': '764.60 ms', 'Attn-SDID': '4.62 ms'}
+one estimate + 38 placebos: {'SC': '0.184 s', 'SDID': '0.314 s', 'ASCM': '0.193 s', 'SyncTwin': '2.997 s', 'Milestone (GRU-dist)': '0.010 s', 'Attn-SDID': '0.012 s'}

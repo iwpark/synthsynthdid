@@ -1,0 +1,33 @@
+standard
+  DiD                        rmse=2.220 (se 0.040) bias=+1.267 path=2.352
+  SC                         rmse=1.148 (se 0.032) bias=+0.457 path=1.325
+  SDID                       rmse=0.830 (se 0.017) bias=+0.285 path=1.036
+  ASCM                       rmse=0.747 (se 0.015) bias=+0.175 path=0.977
+  SyncTwin                   rmse=1.179 (se 0.031) bias=+0.375 path=1.394
+  Milestone (GRU-dist)       rmse=0.839±0.002 bias=+0.246 path=1.054 effN=9.4 | ens=0.838 | dMSE vs SDID=+0.0164 (se 0.0140)
+  + time attention           rmse=0.830±0.002 bias=+0.182 path=1.047 effN=11.8 | ens=0.828 | dMSE vs SDID=+0.0001 (se 0.0120)
+  + pairwise inputs          rmse=0.797±0.002 bias=+0.169 path=1.014 effN=10.5 | ens=0.795 | dMSE vs SDID=-0.0537 (se 0.0127)
+  + donor self-attn          rmse=0.793±0.003 bias=+0.182 path=1.009 effN=10.7 | ens=0.791 | dMSE vs SDID=-0.0598 (se 0.0118)
+  Attn-SDID (mixed shapes)   rmse=0.803±0.002 bias=+0.192 path=1.018 effN=10.8 | ens=0.800 | dMSE vs SDID=-0.0439 (se 0.0119)
+high_noise
+  DiD                        rmse=2.136 (se 0.037) bias=+1.203 path=2.406
+  SC                         rmse=1.451 (se 0.030) bias=+0.603 path=1.838
+  SDID                       rmse=1.200 (se 0.021) bias=+0.458 path=1.598
+  ASCM                       rmse=1.197 (se 0.021) bias=+0.381 path=1.656
+  SyncTwin                   rmse=1.428 (se 0.029) bias=+0.444 path=1.883
+  Milestone (GRU-dist)       rmse=1.171±0.001 bias=+0.334 path=1.597 effN=7.9 | ens=1.168 | dMSE vs SDID=-0.0677 (se 0.0299)
+  + time attention           rmse=1.152±0.004 bias=+0.318 path=1.578 effN=10.5 | ens=1.148 | dMSE vs SDID=-0.1111 (se 0.0236)
+  + pairwise inputs          rmse=1.185±0.004 bias=+0.335 path=1.620 effN=6.9 | ens=1.181 | dMSE vs SDID=-0.0347 (se 0.0252)
+  + donor self-attn          rmse=1.171±0.003 bias=+0.328 path=1.601 effN=7.4 | ens=1.166 | dMSE vs SDID=-0.0692 (se 0.0234)
+  Attn-SDID (mixed shapes)   rmse=1.168±0.006 bias=+0.331 path=1.598 effN=7.2 | ens=1.161 | dMSE vs SDID=-0.0762 (se 0.0229)
+nonlinear
+  DiD                        rmse=0.812 (se 0.012) bias=+0.390 path=0.965
+  SC                         rmse=0.538 (se 0.009) bias=+0.197 path=0.774
+  SDID                       rmse=0.508 (se 0.009) bias=+0.107 path=0.724
+  ASCM                       rmse=0.528 (se 0.009) bias=+0.082 path=0.776
+  SyncTwin                   rmse=0.567 (se 0.012) bias=+0.159 path=0.827
+  Milestone (GRU-dist)       rmse=0.516±0.003 bias=+0.082 path=0.741 effN=8.9 | ens=0.515 | dMSE vs SDID=+0.0087 (se 0.0061)
+  + time attention           rmse=0.495±0.001 bias=+0.081 path=0.725 effN=11.9 | ens=0.494 | dMSE vs SDID=-0.0124 (se 0.0044)
+  + pairwise inputs          rmse=0.496±0.001 bias=+0.080 path=0.730 effN=8.6 | ens=0.494 | dMSE vs SDID=-0.0119 (se 0.0043)
+  + donor self-attn          rmse=0.496±0.001 bias=+0.084 path=0.727 effN=9.0 | ens=0.494 | dMSE vs SDID=-0.0122 (se 0.0041)
+  Attn-SDID (mixed shapes)   rmse=0.491±0.000 bias=+0.080 path=0.725 effN=8.8 | ens=0.490 | dMSE vs SDID=-0.0164 (se 0.0038)

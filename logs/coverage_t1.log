@@ -1,0 +1,6 @@
+standard   SDID                     cover 0.896  len 2.64  rmse 0.796  (189s)
+standard   Attn-SDID (varied T1)    cover 0.914  len 2.62  rmse 0.778  (22s)
+high_noise SDID                     cover 0.894  len 4.09  rmse 1.270  (182s)
+high_noise Attn-SDID (varied T1)    cover 0.908  len 4.01  rmse 1.210  (22s)
+nonlinear  SDID                     cover 0.936  len 1.97  rmse 0.529  (169s)
+nonlinear  Attn-SDID (varied T1)    cover 0.936  len 1.93  rmse 0.509  (22s)

@@ -1,0 +1,16 @@
+horizon=False T1=4  pairwise=False self_attn=False  max rel grad error: 2.78e-08
+horizon=False T1=4  pairwise=False self_attn=True   max rel grad error: 1.65e-07
+horizon=False T1=4  pairwise=True  self_attn=False  max rel grad error: 1.45e-08
+horizon=False T1=4  pairwise=True  self_attn=True   max rel grad error: 1.27e-07
+horizon=False T1=9  pairwise=False self_attn=False  max rel grad error: 6.79e-08
+horizon=False T1=9  pairwise=False self_attn=True   max rel grad error: 2.19e-07
+horizon=False T1=9  pairwise=True  self_attn=False  max rel grad error: 2.73e-08
+horizon=False T1=9  pairwise=True  self_attn=True   max rel grad error: 1.36e-07
+horizon=True  T1=4  pairwise=False self_attn=False  max rel grad error: 3.64e-08   theta (a) 7.71e-11   theta_b (b) 4.39e-11
+horizon=True  T1=4  pairwise=False self_attn=True   max rel grad error: 1.87e-07   theta (a) 4.46e-10   theta_b (b) 6.19e-11
+horizon=True  T1=4  pairwise=True  self_attn=False  max rel grad error: 2.23e-08   theta (a) 1.19e-10   theta_b (b) 2.21e-10
+horizon=True  T1=4  pairwise=True  self_attn=True   max rel grad error: 1.02e-07   theta (a) 6.20e-11   theta_b (b) 5.70e-11
+horizon=True  T1=9  pairwise=False self_attn=False  max rel grad error: 6.99e-08   theta (a) 1.58e-10   theta_b (b) 1.10e-10
+horizon=True  T1=9  pairwise=False self_attn=True   max rel grad error: 3.08e-07   theta (a) 5.03e-10   theta_b (b) 1.34e-10
+horizon=True  T1=9  pairwise=True  self_attn=False  max rel grad error: 1.74e-08   theta (a) 1.35e-09   theta_b (b) 4.79e-10
+horizon=True  T1=9  pairwise=True  self_attn=True   max rel grad error: 1.71e-08   theta (a) 1.23e-09   theta_b (b) 2.06e-10

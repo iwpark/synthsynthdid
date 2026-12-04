@@ -1,0 +1,6 @@
+standard   ASCM                     cover 0.922  len 2.56  rmse 0.735  (119s)
+standard   SyncTwin                 cover 0.904  len 3.63  rmse 1.139  (1918s)
+high_noise ASCM                     cover 0.902  len 4.19  rmse 1.270  (127s)
+high_noise SyncTwin                 cover 0.902  len 4.88  rmse 1.499  (1969s)
+nonlinear  ASCM                     cover 0.948  len 2.04  rmse 0.553  (118s)
+nonlinear  SyncTwin                 cover 0.930  len 2.21  rmse 0.595  (1931s)

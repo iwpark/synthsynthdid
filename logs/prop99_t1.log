@@ -1,0 +1,22 @@
+39 states, T0=19, T1=12
+  DiD                        ATT  -27.35  placebo SE 17.29  placebo RMSE 17.29
+  SC                         ATT  -19.50  placebo SE 10.64  placebo RMSE 10.65
+  SDID                       ATT  -15.61  placebo SE  9.37  placebo RMSE  9.38
+  ASCM                       ATT  -10.92  placebo SE  9.66  placebo RMSE  9.67
+  SyncTwin                   ATT  -25.32  placebo SE 10.69  placebo RMSE 10.72
+  Milestone (GRU-dist)       ATT  -20.50  placebo SE  9.18  placebo RMSE  9.20
+  + time attention           ATT  -20.42  placebo SE 10.23  placebo RMSE 10.23
+  + pairwise inputs          ATT  -21.25  placebo SE  8.49  placebo RMSE  8.49
+  + donor self-attn          ATT  -20.08  placebo SE  8.62  placebo RMSE  8.63
+  Attn-SDID (mixed shapes)   ATT  -21.40  placebo SE  9.17  placebo RMSE  9.17
+  Attn-SDID (varied T1)      ATT  -21.09  placebo SE  9.05  placebo RMSE  9.05
+  backdating DiD                        RMSE 14.33
+  backdating SC                         RMSE 10.06
+  backdating SDID                       RMSE  6.58
+  backdating ASCM                       RMSE  7.38
+  backdating SyncTwin                   RMSE  7.10
+  backdating + time attention           RMSE  7.01
+  backdating + pairwise inputs          RMSE  7.43
+  backdating + donor self-attn          RMSE  8.63
+  backdating Attn-SDID (mixed shapes)   RMSE  7.52
+  backdating Attn-SDID (varied T1)      RMSE  7.52

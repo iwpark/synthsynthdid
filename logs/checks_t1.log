@@ -1,0 +1,8 @@
+standard Attn-SDID (varied T1) {'ascm_fe': 0.0936, 'ascm_nofe': 0.0854}
+standard Attn-SDID (mixed shapes) {'ascm_fe': 0.0862, 'ascm_nofe': 0.078}
+high_noise Attn-SDID (varied T1) {'ascm_fe': -0.0683, 'ascm_nofe': -0.0712}
+high_noise Attn-SDID (mixed shapes) {'ascm_fe': -0.0686, 'ascm_nofe': -0.0715}
+nonlinear Attn-SDID (varied T1) {'ascm_fe': -0.0399, 'ascm_nofe': -0.0204}
+nonlinear Attn-SDID (mixed shapes) {'ascm_fe': -0.0375, 'ascm_nofe': -0.018}
+Attn-SDID (varied T1) {"in_space_minus_sdid_sq": {"mean": -5.973220456896368, "se": 12.725597818817825, "n": 38}, "backdating_minus_sdid_sq": {"mean": 13.212078389666186, "se": 5.522777724255294, "n": 39}, "backdating_rmse": 7.5158398916716935}
+Attn-SDID (mixed shapes) {"in_space_minus_sdid_sq": {"mean": -3.850643611556606, "se": 13.817210865664531, "n": 38}, "backdating_minus_sdid_sq": {"mean": 13.313262322802972, "se": 5.922513896065019, "n": 39}, "backdating_rmse": 7.522568258937924}

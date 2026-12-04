@@ -1,0 +1,19 @@
+  epoch  1  train post-MSE 0.5833  val post-MSE 0.4863  tau 0.275
+  epoch  2  train post-MSE 0.4740  val post-MSE 0.4493  tau 0.223
+  epoch  3  train post-MSE 0.4492  val post-MSE 0.4277  tau 0.206
+  epoch  4  train post-MSE 0.4310  val post-MSE 0.4134  tau 0.199
+  epoch  5  train post-MSE 0.4181  val post-MSE 0.4121  tau 0.196
+  epoch  6  train post-MSE 0.4124  val post-MSE 0.4034  tau 0.193
+  epoch  7  train post-MSE 0.4089  val post-MSE 0.4036  tau 0.188
+  epoch  8  train post-MSE 0.4081  val post-MSE 0.4011  tau 0.187
+  epoch  9  train post-MSE 0.4067  val post-MSE 0.4018  tau 0.187
+  epoch 10  train post-MSE 0.4032  val post-MSE 0.4047  tau 0.182
+  epoch 11  train post-MSE 0.4021  val post-MSE 0.4014  tau 0.186
+  epoch 12  train post-MSE 0.4018  val post-MSE 0.4022  tau 0.180
+  epoch 13  train post-MSE 0.4005  val post-MSE 0.3983  tau 0.177
+  epoch 14  train post-MSE 0.3989  val post-MSE 0.4039  tau 0.173
+  epoch 15  train post-MSE 0.3986  val post-MSE 0.4027  tau 0.176
+  epoch 16  train post-MSE 0.3958  val post-MSE 0.4005  tau 0.177
+  epoch 17  train post-MSE 0.3952  val post-MSE 0.3983  tau 0.176
+  epoch 18  train post-MSE 0.3953  val post-MSE 0.3997  tau 0.176
+done mu0_seed1 260 s

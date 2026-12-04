@@ -1,0 +1,17 @@
+noise_sd 0.25 {'DiD': 2.1, 'SC': 1.047, 'SDID': 0.56, 'Milestone (GRU-dist)': 0.652, '+ donor self-attn': 0.603, 'Attn-SDID (mixed shapes)': 0.613, 'ASCM': 0.402, 'SyncTwin': 1.07, 'Attn-SDID (varied T1)': 0.629}
+noise_sd 0.5 {'DiD': 2.109, 'SC': 1.199, 'SDID': 0.805, 'Milestone (GRU-dist)': 0.814, '+ donor self-attn': 0.774, 'Attn-SDID (mixed shapes)': 0.782, 'ASCM': 0.732, 'SyncTwin': 1.251, 'Attn-SDID (varied T1)': 0.783}
+noise_sd 1.0 {'DiD': 2.146, 'SC': 1.528, 'SDID': 1.225, 'Milestone (GRU-dist)': 1.198, '+ donor self-attn': 1.206, 'Attn-SDID (mixed shapes)': 1.2, 'ASCM': 1.223, 'SyncTwin': 1.573, 'Attn-SDID (varied T1)': 1.184}
+noise_sd 1.5 {'DiD': 2.21, 'SC': 1.837, 'SDID': 1.566, 'Milestone (GRU-dist)': 1.551, '+ donor self-attn': 1.601, 'Attn-SDID (mixed shapes)': 1.574, 'ASCM': 1.598, 'SyncTwin': 1.865, 'Attn-SDID (varied T1)': 1.566}
+select 0.0 {'DiD': 1.63, 'SC': 0.815, 'SDID': 0.679, 'Milestone (GRU-dist)': 0.702, '+ donor self-attn': 0.676, 'Attn-SDID (mixed shapes)': 0.682, 'ASCM': 0.661, 'SyncTwin': 0.959, 'Attn-SDID (varied T1)': 0.688}
+select 0.5 {'DiD': 1.808, 'SC': 0.976, 'SDID': 0.736, 'Milestone (GRU-dist)': 0.749, '+ donor self-attn': 0.712, 'Attn-SDID (mixed shapes)': 0.713, 'ASCM': 0.688, 'SyncTwin': 1.08, 'Attn-SDID (varied T1)': 0.723}
+select 1.0 {'DiD': 2.109, 'SC': 1.199, 'SDID': 0.805, 'Milestone (GRU-dist)': 0.814, '+ donor self-attn': 0.774, 'Attn-SDID (mixed shapes)': 0.782, 'ASCM': 0.732, 'SyncTwin': 1.251, 'Attn-SDID (varied T1)': 0.783}
+select 2.0 {'DiD': 2.829, 'SC': 1.567, 'SDID': 0.969, 'Milestone (GRU-dist)': 0.956, '+ donor self-attn': 0.915, 'Attn-SDID (mixed shapes)': 0.927, 'ASCM': 0.804, 'SyncTwin': 1.523, 'Attn-SDID (varied T1)': 0.931}
+t_pre 6 {'DiD': 1.331, 'SC': 1.154, 'SDID': 1.019, '+ donor self-attn': 0.992, 'Attn-SDID (mixed shapes)': 0.98, 'ASCM': 1.115, 'SyncTwin': 1.201, 'Attn-SDID (varied T1)': 0.983}
+t_pre 10 {'DiD': 1.607, 'SC': 1.137, 'SDID': 0.96, '+ donor self-attn': 0.933, 'Attn-SDID (mixed shapes)': 0.921, 'ASCM': 0.942, 'SyncTwin': 1.231, 'Attn-SDID (varied T1)': 0.926}
+t_pre 19 {'DiD': 2.109, 'SC': 1.199, 'SDID': 0.805, 'Milestone (GRU-dist)': 0.814, '+ donor self-attn': 0.774, 'Attn-SDID (mixed shapes)': 0.782, 'ASCM': 0.732, 'SyncTwin': 1.251, 'Attn-SDID (varied T1)': 0.783}
+t_pre 30 {'DiD': 2.814, 'SC': 1.249, 'SDID': 0.731, '+ donor self-attn': 0.718, 'Attn-SDID (mixed shapes)': 0.722, 'ASCM': 0.587, 'SyncTwin': 1.258, 'Attn-SDID (varied T1)': 0.736}
+t_pre 40 {'DiD': 3.351, 'SC': 1.463, 'SDID': 0.658, '+ donor self-attn': 0.676, 'Attn-SDID (mixed shapes)': 0.68, 'ASCM': 0.498, 'SyncTwin': 1.409, 'Attn-SDID (varied T1)': 0.694}
+n_donors 10 {'DiD': 2.155, 'SC': 1.583, 'SDID': 0.991, 'Milestone (GRU-dist)': 0.898, '+ donor self-attn': 0.89, 'Attn-SDID (mixed shapes)': 0.899, 'ASCM': 0.874, 'SyncTwin': 1.575, 'Attn-SDID (varied T1)': 0.899}
+n_donors 20 {'DiD': 2.147, 'SC': 1.404, 'SDID': 0.878, 'Milestone (GRU-dist)': 0.881, '+ donor self-attn': 0.836, 'Attn-SDID (mixed shapes)': 0.841, 'ASCM': 0.802, 'SyncTwin': 1.384, 'Attn-SDID (varied T1)': 0.841}
+n_donors 38 {'DiD': 2.109, 'SC': 1.199, 'SDID': 0.805, 'Milestone (GRU-dist)': 0.814, '+ donor self-attn': 0.774, 'Attn-SDID (mixed shapes)': 0.782, 'ASCM': 0.732, 'SyncTwin': 1.251, 'Attn-SDID (varied T1)': 0.783}
+n_donors 60 {'DiD': 2.249, 'SC': 1.077, 'SDID': 0.764, 'Milestone (GRU-dist)': 0.792, '+ donor self-attn': 0.749, 'Attn-SDID (mixed shapes)': 0.756, 'ASCM': 0.697, 'SyncTwin': 1.154, 'Attn-SDID (varied T1)': 0.763}
