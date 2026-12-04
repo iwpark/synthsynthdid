@@ -1,0 +1,19 @@
+\begin{tabular}{lccccc}
+\toprule
+ & \multicolumn{3}{c}{Standard (training regime)} & High noise & Nonlinear \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-5}\cmidrule(lr){6-6}
+Method & Effect RMSE & Bias & Path RMSE & Effect RMSE & Effect RMSE \\
+\midrule
+DiD & 2.220 & 1.267 & 2.352 & 2.136 & 0.812 \\
+SC & 1.148 & 0.457 & 1.325 & 1.451 & 0.538 \\
+Augmented SC (ridge) & \textbf{0.747} & 0.175 & \textbf{0.977} & 1.197 & 0.528 \\
+SyncTwin (simplified) & 1.179 & 0.375 & 1.394 & 1.428 & 0.567 \\
+SDID & 0.830 & 0.285 & 1.036 & 1.200 & 0.508 \\
+\midrule
+Milestone (GRU distance) & 0.839\tiny{$\pm$0.002} & 0.246\tiny{$\pm$0.003} & 1.054\tiny{$\pm$0.001} & 1.171\tiny{$\pm$0.001} & 0.516\tiny{$\pm$0.003} \\
+\quad + time attention & 0.830\tiny{$\pm$0.002} & 0.182\tiny{$\pm$0.009} & 1.047\tiny{$\pm$0.002} & \textbf{1.152}\tiny{$\pm$0.004} & 0.495\tiny{$\pm$0.001} \\
+\quad + pairwise inputs & 0.797\tiny{$\pm$0.002} & 0.169\tiny{$\pm$0.009} & 1.014\tiny{$\pm$0.001} & 1.185\tiny{$\pm$0.004} & 0.496\tiny{$\pm$0.001} \\
+\quad + donor self-attn & 0.793\tiny{$\pm$0.003} & 0.182\tiny{$\pm$0.002} & 1.009\tiny{$\pm$0.002} & 1.171\tiny{$\pm$0.003} & 0.496\tiny{$\pm$0.001} \\
+\textbf{Attn-SDID} (mixed shapes) & 0.803\tiny{$\pm$0.002} & 0.192\tiny{$\pm$0.011} & 1.018\tiny{$\pm$0.002} & 1.168\tiny{$\pm$0.006} & \textbf{0.491}\tiny{$\pm$0.000} \\
+\bottomrule
+\end{tabular}
