@@ -1,0 +1,108 @@
+{
+ "rule": "(fixed before training): the variant with the lowest mean (over 3 seeds) validation\npost-period MSE on the varied-T1 validation panels (2,000 panels; each panel's MSE is\naveraged over its own T1, then panels are averaged with equal weight). The T1 = 12\nmixed-shape validation loss is reported alongside for reference only.",
+ "variants": {
+  "a": {
+   "prefix": "attn-full-multi",
+   "seeds": [
+    {
+     "seed": 0,
+     "val_varied_t1": 0.4053775197047888,
+     "val_t1_12": 0.47359771426604585,
+     "epochs": 23,
+     "n_params": 2307
+    },
+    {
+     "seed": 1,
+     "val_varied_t1": 0.40340998594810545,
+     "val_t1_12": 0.47048006985097424,
+     "epochs": 21,
+     "n_params": 2307
+    },
+    {
+     "seed": 2,
+     "val_varied_t1": 0.4046443812254626,
+     "val_t1_12": 0.4720889267512752,
+     "epochs": 21,
+     "n_params": 2307
+    }
+   ],
+   "val_varied_t1": {
+    "mean": 0.40447729562611895,
+    "sd": 0.0009943517833509127
+   },
+   "val_t1_12": {
+    "mean": 0.47205557028943174,
+    "sd": 0.0015590898514411694
+   }
+  },
+  "b": {
+   "prefix": "attn-full-multi-t1",
+   "seeds": [
+    {
+     "seed": 0,
+     "val_varied_t1": 0.4045909465640138,
+     "val_t1_12": 0.4775798946399752,
+     "epochs": 18,
+     "n_params": 2307
+    },
+    {
+     "seed": 1,
+     "val_varied_t1": 0.40298573237754104,
+     "val_t1_12": 0.477420852738679,
+     "epochs": 19,
+     "n_params": 2307
+    },
+    {
+     "seed": 2,
+     "val_varied_t1": 0.40298816673998933,
+     "val_t1_12": 0.47895317547666333,
+     "epochs": 19,
+     "n_params": 2307
+    }
+   ],
+   "val_varied_t1": {
+    "mean": 0.4035216152271814,
+    "sd": 0.0009260689026627346
+   },
+   "val_t1_12": {
+    "mean": 0.4779846409517725,
+    "sd": 0.0008425366021847882
+   }
+  },
+  "c": {
+   "prefix": "attn-full-multi-t1-hc",
+   "seeds": [
+    {
+     "seed": 0,
+     "val_varied_t1": 0.4012625227544595,
+     "val_t1_12": 0.47649578741142645,
+     "epochs": 18,
+     "n_params": 2310
+    },
+    {
+     "seed": 1,
+     "val_varied_t1": 0.40374982738902926,
+     "val_t1_12": 0.47605354071429806,
+     "epochs": 22,
+     "n_params": 2310
+    },
+    {
+     "seed": 2,
+     "val_varied_t1": 0.4038604928727165,
+     "val_t1_12": 0.4770730457560422,
+     "epochs": 18,
+     "n_params": 2310
+    }
+   ],
+   "val_varied_t1": {
+    "mean": 0.40295761433873506,
+    "sd": 0.0014690348265549678
+   },
+   "val_t1_12": {
+    "mean": 0.4765407912939222,
+    "sd": 0.0005112403002651502
+   }
+  }
+ },
+ "chosen": "c"
+}
